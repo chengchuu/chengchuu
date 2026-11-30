@@ -1,6 +1,6 @@
 # Hi, I'm Cheng 👋
 
-I live with my cat, Dudu.
+I live with my cat, Dudu. [Find me on Instagram](https://www.instagram.com/chengchuu3/).
 
 <img src="./images/dudu-225x159-tiny.png" alt="Dudu" width="229" height="165">
 
