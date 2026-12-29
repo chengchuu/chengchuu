@@ -17,7 +17,7 @@ I live with my cat, Dudu. [Find me on Instagram](https://www.instagram.com/cheng
 | WeChat Launch App | [Home](https://chengchuu.github.io/mazey-wechat-launch-app/) · [Playground](https://chengchuu.github.io/mazey-wechat-launch-app/playground/) · [API](https://chengchuu.github.io/mazey-wechat-launch-app/api/) | 2023-05-03 | 2026-12-28 |
 | WordPress Utils | [Home](https://chengchuu.github.io/mazey-wordpress-utils/) · [Playground](https://chengchuu.github.io/mazey-wordpress-utils/playground/) · [API](https://chengchuu.github.io/mazey-wordpress-utils/api/) | 2022-05-02 | 2026-12-24 |
 | Taro Utils | [Home](https://chengchuu.github.io/mazey-taro-utils/) · [Playground](https://chengchuu.github.io/mazey-taro-utils/playground/) · [API](https://chengchuu.github.io/mazey-taro-utils/api/) | 2024-05-20 | 2026-12-23 |
-| SCP Next CLI | [Home](https://chengchuu.github.io/scp-next/) · [Examples](https://chengchuu.github.io/scp-next/examples/) · [API](https://chengchuu.github.io/scp-next/api/) | 2026-07-03 | 2026-12-26 |
+| SCP Next CLI | [Home](https://chengchuu.github.io/scp-next/) · [Examples](https://chengchuu.github.io/scp-next/examples/) · [API](https://chengchuu.github.io/scp-next/api/) | 2026-07-03 | 2026-12-29 |
 
 ## Go Packages
 
